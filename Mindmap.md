@@ -1,1 +1,0 @@
-![](https://github.com/liamb8/capstone/blob/main/mindmap.jpg)
