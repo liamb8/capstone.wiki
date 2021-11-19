@@ -1,8 +1,7 @@
 ## Project 2 Description:
-During Project 2 I plan to dive deeper into using the Go language as a Security Concept. I'm going to further read the chapters within the Scurity with Golang book and meet with Duane to discuss about the chapters read and what programs to create. I also will be further diving into the test programs provided by the book and messing around with them to create holes within the program for others to fix.
+During Project 2 I plan to work on creating a SSH Hardening Lab. Since I switched projects very recently there's only 1 lab currently. In the SSH Hardening Lab I plan to walk through the steps of disabling root login, max login tries, using ssh keys for login instead of passwords, changing the protocol ssh uses, setting session timeouts, and allowing on specific accounts to be sshd into. 
 
 ## Goals:
-* Read 3 Chapters within the Security With Go Book
-* Further use the test programs provided by the book and try to create holes within them for someone to fix.
-* Create note pages for all 3 chapters read.
-* Demonstrate the programs and knowledge learned from the Security with Go Book.
+* Create a SSH Hardening Lab on Ubuntu Linux
+* Create the documentation and steps for the hardening steps for SSH
+* Demonstrate a working SSH Hardening Lab
