@@ -5,3 +5,5 @@ During Project 2 I plan to work on creating a SSH Hardening Lab. Since I switche
 * Create a SSH Hardening Lab on Ubuntu Linux
 * Create the documentation and steps for the hardening steps for SSH
 * Demonstrate a working SSH Hardening Lab
+
+Video Demo: https://drive.google.com/file/d/1P8jXgSqL7OaUQkWRhWM29tAwOkXmWej0/view
