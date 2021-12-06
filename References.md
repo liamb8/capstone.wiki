@@ -6,5 +6,5 @@
 |  | This is the reference used when creating the SSH Hardening Lab|
 | [3](references#3) | [Michael Boelen, (2019). OpenSSH security and hardening](https://linux-audit.com/audit-and-harden-your-ssh-configuration/). 
 |  | This is the reference used explaining the important of SSH Hardening|
-| [4](references#3) | [VMWare, (2021). VMware History and Interactive Timeline](https://www.vmware.com/timeline.html). 
+| [4](references#4) | [VMWare, (2021). VMware History and Interactive Timeline](https://www.vmware.com/timeline.html). 
 |  | This is the reference used for the Background and History Vmware part|
