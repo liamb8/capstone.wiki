@@ -1,7 +1,4 @@
 # Background and History
 
-## VMWare Workstation
-With my project it relies on the use of VMWare Workstation to run VMs for the use of each lab. VMWare's history begins in 1998 in Palo Alto, California. It's here where five technologists came together to form VMWare as a company with Diane Greene as CEO. By the end of that year the company grew from 5 employees to 20. [Source](https://github.com/liamb8/capstone/wiki/references#4)
-
-## SSH
-One of the labs created within my project focuses on the use of SSH and the hardening of it. Secure Shell was created in 1995 in Finland by Tatu Ylonen in response to a password sniffing attack at his university. After noticing the laws in plain text communication for secure information he created Secure Shell with a focus on encryption and security. [Source](https://github.com/liamb8/capstone/wiki/references#5)
+## CyberPatriot Program
+CyberPatriot is the National Youth Cyber Education Program created by the Air Force Association to inspire K-12 students toward careers in cybersecurity or other science, technology, engineering, and mathematics (STEM) disciplines critical to our nation's future. ​At the core of the program is the National Youth Cyber Defense Competition, the nation's largest cyber defense competition that puts high school and middle school students in charge of securing virtual networks. Other programs include AFA CyberCamps, an elementary school cyber education initiative, a children’s literature series, CyberGenerations –a seni​​​​or citizen cyber safety initiative, and a Tech Caregivers program designed to encourage cyber-savvy volunteers to give back to their communities. 
