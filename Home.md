@@ -4,6 +4,8 @@ Welcome to Cyberlabs - a set of cybersecurity training resources focusing on hos
 Lab Requirements
 Lab environments are distributed as Virtual Machines in OVA files or VMX files. Linux environments can be directly downloaded and run as an appliance in Virtualization software.
 
+Project Board:
+* [CyberLabs Project Board](https://github.com/liamb8/capstone/projects/3)
 
 Linux Labs:
 * [SSH Hardening Lab](https://github.com/liamb8/capstone/blob/main/Labs/SSH%20Hardening/SSH%20Hardening%20Lab.md)
