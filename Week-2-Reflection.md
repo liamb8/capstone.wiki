@@ -1,1 +1,3 @@
 # Week 2 Reflection
+
+During this Week I worked on finishing up the documentation for the VSFTPd lab. I've uploaded the documentation in the Code section of Github the link to the lab is [here](https://github.com/liamb8/capstone/tree/main/Labs/VSFTPd). I also made sure to test that all the steps shown within the lab worked on the VM that will be provided in the lab. Besides working on the VSFTPd lab I researched into some ways to complete the next Apache lab. I haven't encountered any major issues with the VSFTPd lab but I suspect I'll likely run into some trouble with the next lab. I plan on continuing to research some ways to do it. For the next 2 weeks I'm going to be working on the Apache lab which will be the last lab done at the end of the first Sprint. 
