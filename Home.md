@@ -8,4 +8,5 @@ Project Board:
 * [CyberLabs Project Board](https://github.com/liamb8/capstone/projects/3)
 
 Linux Labs:
-* [SSH Hardening Lab](https://github.com/liamb8/capstone/blob/main/Labs/SSH%20Hardening/SSH%20Hardening%20Lab.md)
+* [SSH Hardening Lab](https://github.com/liamb8/capstone/blob/main/Labs/SSH%20Hardening/SSH%20Hardening%20Lab.md)  
+* [VSFTPd Lab](https://github.com/liamb8/capstone/tree/main/Labs/VSFTPd)
