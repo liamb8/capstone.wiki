@@ -8,3 +8,7 @@
 |  | This is the reference used explaining the important of SSH Hardening|
 | [4](references#4) | [CyberPatriot, (2021). CyberPatriot](https://www.uscyberpatriot.org/Pages/About/What-is-CyberPatriot.aspx). 
 |  | This is the reference used for the Background and History CyberPatriot Program|
+| [5](references#5) | [Mark Lahn, (2018). How to Install and Configure a Personal FTP Server Using VSFTPd on Ubuntu](https://www.servermania.com/kb/articles/install-personal-ftp-server/). 
+|  | This is the reference used for the VSFTPd Lab|
+| [6](references#6) | [Pawan Jaiswal, (2020). Beginner Guide on Attacking and Defending FTP Server](https://infosecwriteups.com/beginner-guide-on-attacking-and-defending-ftp-server-part-1-2-635d5373adf1). 
+|  | This is the reference used for the VSFTPd Lab|
