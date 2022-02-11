@@ -10,3 +10,4 @@ Project Board:
 Linux Labs:
 * [SSH Hardening Lab](https://github.com/liamb8/capstone/blob/main/Labs/SSH%20Hardening/SSH%20Hardening%20Lab.md)  
 * [VSFTPd Lab](https://github.com/liamb8/capstone/tree/main/Labs/VSFTPd)
+* [Apache Lab](https://github.com/liamb8/capstone/blob/main/Labs/Apache%20Lab/ApacheLab.md)
