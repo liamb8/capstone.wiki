@@ -1,0 +1,1 @@
+During Week 4 I continued working on the Apache Lab and finishing it off by the end of the Sprint Period. As of right now I've completed the Apache lab and it's setup for anyone to download the VM and work on the Lab themselves. Besides this reflecting back on the entire sprint period I've finished everything that I set goals on to complete.
