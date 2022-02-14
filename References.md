@@ -12,7 +12,7 @@
 |  | This is the reference used for the VSFTPd Lab|
 | [6](references#6) | [Pawan Jaiswal, (2020). Beginner Guide on Attacking and Defending FTP Server](https://infosecwriteups.com/beginner-guide-on-attacking-and-defending-ftp-server-part-1-2-635d5373adf1). 
 |  | This is the reference used for the VSFTPd Lab|
-| [7](references#7) | [Chandan Kumar, (2020). Apache Web Server Hardening and Security Guide](https://geekflare.com/apache-web-server-hardening-security/). 
+| [7](references#7) | [Chandan Kumar, (2022). Apache Web Server Hardening and Security Guide](https://geekflare.com/apache-web-server-hardening-security/). 
 |  | This is the reference used for the Apache Lab|
-| [8](references#8) | [Rahul Kumar, (2020). How To Disable HTTP Methods in Apache](https://tecadmin.net/how-to-disable-http-methods-in-apache/). 
+| [8](references#8) | [Rahul Kumar, (2021). How To Disable HTTP Methods in Apache](https://tecadmin.net/how-to-disable-http-methods-in-apache/). 
 |  | This is the reference used for the Apache Lab|
